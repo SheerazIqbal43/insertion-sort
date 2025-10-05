@@ -1,0 +1,5 @@
+{
+  "name": "Insertion Sort Manual",
+  "description": "An interactive, animated web application that visually demonstrates the Insertion Sort algorithm on both Arrays and Singly Linked Lists, designed for educational purposes.",
+  "requestFramePermissions": []
+}
